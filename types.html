@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Виды чая</title>
+<link rel="icon" href="https://staticeupravozato.mondo.rs/Picture/13813/jpeg/Detoks-jetre_1528088030.jpg?ts=2026-01-27T14:44:13" type="image/jpeg">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Georgia, 'Times New Roman', serif; background: #14231C; color: #F5F0E1; line-height: 1.7; }
+header { position: sticky; top: 0; z-index: 100; background: #0E1814; border-bottom: 2px solid #C9A227; display: flex; justify-content: space-between; align-items: center; padding: 18px 40px; flex-wrap: wrap; }
+.logo { color: #C9A227; font-size: 1.7em; letter-spacing: 3px; }
+.logo span { color: #7FB069; }
+nav a { color: #F5F0E1; text-decoration: none; margin-left: 28px; font-size: 1.05em; transition: color 0.3s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+nav a:hover, nav a.active { color: #C9A227; border-bottom: 2px solid #C9A227; }
+.banner { text-align: center; padding: 60px 20px 30px; }
+.banner h1 { color: #C9A227; font-size: 2.8em; letter-spacing: 3px; }
+.banner p { color: #E8D9A0; font-style: italic; margin-top: 10px; }
+section { max-width: 1000px; margin: 0 auto; padding: 30px 25px; }
+h2 { color: #C9A227; font-size: 2em; border-bottom: 1px solid rgba(201,162,39,0.4); padding-bottom: 12px; margin-bottom: 25px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 25px; }
+.card { background: #1C2E24; border: 1px solid rgba(201,162,39,0.25); border-radius: 12px; overflow: hidden; transition: transform 0.3s, border-color 0.3s; }
+.card:hover { transform: translateY(-6px); border-color: #C9A227; }
+.card img { width: 100%; height: 220px; object-fit: cover; display: block; }
+.card-body { padding: 20px; }
+.card-body h3 { color: #7FB069; font-size: 1.4em; margin-bottom: 10px; }
+.card-body p { color: #CFC9B8; margin-bottom: 12px; }
+.fact { background: rgba(201,162,39,0.12); border-left: 3px solid #C9A227; padding: 10px 14px; border-radius: 6px; font-size: 0.92em; color: #E8D9A0; }
+footer { text-align: center; padding: 30px; color: rgba(245,240,225,0.55); border-top: 1px solid rgba(201,162,39,0.2); }
+@media (max-width: 600px) { header { padding: 15px 20px; } nav a { margin-left: 14px; } }
+</style>
+</head>
+<body>
+<header>
+<div class="logo">茶 <span>Чай</span></div>
+<nav>
+<a href="index.html">Главная</a>
+<a href="types.html" class="active">Виды чая</a>
+<a href="ceremony.html">Церемония</a>
+<a href="history.html">История</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>Виды чая</h1>
+<p>Каждый лист — своя история, свой вкус, свой цвет</p>
+</div>
+
+<section>
+<div class="grid">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1143635084/ru/фото/налейте-зеленый-чай.jpg?s=612x612&w=0&k=20&c=Kcf7v1osOMykpbtIWxA9S84KiQ3I-hnkR_NsHcJ7C4w=" alt="Зелёный чай">
+<div class="card-body"><h3>Зелёный чай</h3><p>Неферментированный чай с нежным травяным вкусом и светлым настоем. Самый близкий к природе — лист быстро прогревают, сохраняя максимум пользы.</p><div class="fact"><b>Факт:</b> В зелёном чае много антиоксидантов катехинов, которые поддерживают сердце и иммунитет.</div></div>
+</div>
+<div class="card">
+<img src="https://avatars.mds.yandex.net/i?id=b88dc25265fa5301f48ae2ad22385b87_l-5656601-images-thumbs&n=13" alt="Улун">
+<div class="card-body"><h3>Улун</h3><p>Полуферментированный чай — золотая середина между зелёным и чёрным. Раскрывается сложным цветочно-медовым ароматом и выдерживает много проливов.</p><div class="fact"><b>Факт:</b> Название «улун» означает «чёрный дракон» — из-за тёмных скрученных листьев.</div></div>
+</div>
+<div class="card">
+<img src="https://i.pinimg.com/736x/32/aa/a5/32aaa52fbe391a2d34bb2262787f546a.jpg" alt="Белый чай">
+<div class="card-body"><h3>Белый чай</h3><p>Самый деликатный и минимально обработанный чай из молодых почек. Светлый, почти прозрачный настой с мягким сладковатым вкусом.</p><div class="fact"><b>Факт:</b> Белый чай собирают всего несколько недель в году — потому он так ценен.</div></div>
+</div>
+<div class="card">
+<img src="https://ir-3.ozone.ru/s3/multimedia-7/w1200/6594115255.jpg" alt="Пуэр">
+<div class="card-body"><h3>Пуэр</h3><p>Прессованный чай с глубокой тёмной историей, который со временем только становится лучше. Насыщенный, землистый, с бархатным настоем.</p><div class="fact"><b>Факт:</b> Хороший пуэр может выдерживаться десятилетиями, как дорогое вино.</div></div>
+</div>
+</div>
+</section>
+
+<footer><p>茶 Сделано с любовью к чаю | 2026</p></footer>
+</body>
+</html>
