@@ -1,13 +1,77 @@
-<!doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="ru">
 <head>
-<meta charset="utf-8">
-<title>Мой сайт</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Чай</title>
+<link rel="icon" href="https://staticeupravozato.mondo.rs/Picture/13813/jpeg/Detoks-jetre_1528088030.jpg?ts=2026-01-27T14:44:13" type="image/jpeg">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Georgia, 'Times New Roman', serif; background: #14231C; color: #F5F0E1; line-height: 1.7; }
+header { position: sticky; top: 0; z-index: 100; background: #0E1814; border-bottom: 2px solid #C9A227; display: flex; justify-content: space-between; align-items: center; padding: 18px 40px; flex-wrap: wrap; }
+.logo { color: #C9A227; font-size: 1.7em; letter-spacing: 3px; }
+.logo span { color: #7FB069; }
+nav a { color: #F5F0E1; text-decoration: none; margin-left: 28px; font-size: 1.05em; transition: color 0.3s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+nav a:hover, nav a.active { color: #C9A227; border-bottom: 2px solid #C9A227; }
+.hero { position: relative; height: 75vh; min-height: 420px; background: url('https://staticeupravozato.mondo.rs/Picture/13813/jpeg/Detoks-jetre_1528088030.jpg?ts=2026-01-27T14:44:13') center/cover no-repeat; display: flex; align-items: center; justify-content: center; text-align: center; }
+.hero::before { content: ''; position: absolute; inset: 0; background: linear-gradient(rgba(14,24,20,0.55), rgba(20,35,28,0.85)); }
+.hero-content { position: relative; z-index: 2; padding: 20px; }
+.hero-content h1 { font-size: 3.4em; color: #F5F0E1; letter-spacing: 4px; margin-bottom: 15px; }
+.hero-content .zh { color: #C9A227; font-size: 2em; }
+.hero-content p { font-size: 1.3em; color: #E8D9A0; font-style: italic; max-width: 600px; margin: 0 auto; }
+section { max-width: 1000px; margin: 0 auto; padding: 50px 25px; }
+h2 { color: #C9A227; font-size: 2em; border-bottom: 1px solid rgba(201,162,39,0.4); padding-bottom: 12px; margin-bottom: 25px; letter-spacing: 1px; }
+.lead { font-size: 1.15em; color: #D8D2C0; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 25px; margin-top: 25px; }
+.card { background: #1C2E24; border: 1px solid rgba(201,162,39,0.25); border-radius: 12px; overflow: hidden; transition: transform 0.3s, border-color 0.3s; }
+.card:hover { transform: translateY(-6px); border-color: #C9A227; }
+.card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.card-body { padding: 18px; }
+.card-body h3 { color: #7FB069; margin-bottom: 8px; }
+.card-body p { color: #CFC9B8; font-size: 0.95em; }
+.btn { display: inline-block; background: #C9A227; color: #14231C; padding: 12px 26px; border-radius: 30px; text-decoration: none; font-weight: bold; margin-top: 25px; transition: background 0.3s; }
+.btn:hover { background: #E0B83A; }
+footer { text-align: center; padding: 30px; color: rgba(245,240,225,0.55); border-top: 1px solid rgba(201,162,39,0.2); }
+@media (max-width: 600px) { .hero-content h1 { font-size: 2.2em; } header { padding: 15px 20px; } nav a { margin-left: 14px; } }
+</style>
 </head>
 <body>
-<h1>ТГПУ</h1>
-<p>Я учусь в <a href="https://tspu.ru">ТГПУ</a>.</p>
+<header>
+<div class="logo">茶 <span>Чай</span></div>
+<nav>
+<a href="index.html" class="active">Главная</a>
+<a href="types.html">Виды чая</a>
+<a href="ceremony.html">Церемония</a>
+<a href="history.html">История</a>
+</nav>
+</header>
+
+<div class="hero">
+<div class="hero-content">
+<h1>Путь чая</h1>
+<p>«Чай — это тишина, в которой рождаются мысли»</p>
+</div>
+</div>
+
+<section>
+<h2>Добро пожаловать в мир чая</h2>
+<p class="lead">Чай — древнейший напиток, подаривший миру не только вкус, но и философию спокойствия, внимательности и уважения к моменту. За тысячи лет он прошёл путь от целебного отвара до утончённой церемонии, став символом восточной культуры. Здесь вы узнаете о видах чая, искусстве заваривания и истории этого удивительного напитка.</p>
+<div class="grid">
+<div class="card">
+<img src="https://media.istockphoto.com/id/1143635084/ru/фото/налейте-зеленый-чай.jpg?s=612x612&w=0&k=20&c=Kcf7v1osOMykpbtIWxA9S84KiQ3I-hnkR_NsHcJ7C4w=" alt="Виды чая">
+<div class="card-body"><h3>Виды чая</h3><p>Зелёный, улун, белый и пуэр — каждый со своим характером.</p></div>
+</div>
+<div class="card">
+<img src="https://avatars.mds.yandex.net/get-mpic/18322766/2a0000019c93a0c36772351ed41d269b0a38/orig" alt="Церемония">
+<div class="card-body"><h3>Церемония</h3><p>Искусство заваривания и правильная посуда.</p></div>
+</div>
+<div class="card">
+<img src="https://static.tildacdn.com/tild6438-6364-4366-a634-343835396232/6d1aedba-b00f-59bc-9.jpeg" alt="История">
+<div class="card-body"><h3>История</h3><p>Как чай покорил мир — легенды и факты.</p></div>
+</div>
+</div>
+</section>
+
+<footer><p>茶 Сделано с любовью к чаю | 2026</p></footer>
 </body>
 </html>
-
-
