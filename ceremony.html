@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Чайная церемония</title>
+<link rel="icon" href="https://staticeupravozato.mondo.rs/Picture/13813/jpeg/Detoks-jetre_1528088030.jpg?ts=2026-01-27T14:44:13" type="image/jpeg">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: Georgia, 'Times New Roman', serif; background: #14231C; color: #F5F0E1; line-height: 1.7; }
+header { position: sticky; top: 0; z-index: 100; background: #0E1814; border-bottom: 2px solid #C9A227; display: flex; justify-content: space-between; align-items: center; padding: 18px 40px; flex-wrap: wrap; }
+.logo { color: #C9A227; font-size: 1.7em; letter-spacing: 3px; }
+.logo span { color: #7FB069; }
+nav a { color: #F5F0E1; text-decoration: none; margin-left: 28px; font-size: 1.05em; transition: color 0.3s; border-bottom: 2px solid transparent; padding-bottom: 4px; }
+nav a:hover, nav a.active { color: #C9A227; border-bottom: 2px solid #C9A227; }
+.banner { text-align: center; padding: 60px 20px 30px; }
+.banner h1 { color: #C9A227; font-size: 2.8em; letter-spacing: 3px; }
+.banner p { color: #E8D9A0; font-style: italic; margin-top: 10px; }
+section { max-width: 1000px; margin: 0 auto; padding: 30px 25px; }
+h2 { color: #C9A227; font-size: 2em; border-bottom: 1px solid rgba(201,162,39,0.4); padding-bottom: 12px; margin-bottom: 25px; }
+.steps { counter-reset: step; display: grid; gap: 18px; }
+.step { background: #1C2E24; border: 1px solid rgba(201,162,39,0.25); border-radius: 12px; padding: 20px 20px 20px 70px; position: relative; }
+.step::before { counter-increment: step; content: counter(step); position: absolute; left: 20px; top: 20px; width: 38px; height: 38px; background: #C9A227; color: #14231C; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: bold; font-size: 1.2em; }
+.step h3 { color: #7FB069; margin-bottom: 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 25px; margin-top: 25px; }
+.card { background: #1C2E24; border: 1px solid rgba(201,162,39,0.25); border-radius: 12px; overflow: hidden; transition: transform 0.3s, border-color 0.3s; display: flex; flex-direction: column; }
+.card:hover { transform: translateY(-6px); border-color: #C9A227; }
+.card img { width: 100%; height: 200px; object-fit: cover; display: block; }
+.card-body { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; }
+.card-body h3 { color: #7FB069; margin-bottom: 8px; }
+.card-body p { color: #CFC9B8; font-size: 0.95em; flex-grow: 1; }
+.buy { display: inline-block; background: #C9A227; color: #14231C; padding: 10px 20px; border-radius: 30px; text-decoration: none; font-weight: bold; margin-top: 15px; text-align: center; transition: background 0.3s; }
+.buy:hover { background: #E0B83A; }
+footer { text-align: center; padding: 30px; color: rgba(245,240,225,0.55); border-top: 1px solid rgba(201,162,39,0.2); }
+@media (max-width: 600px) { header { padding: 15px 20px; } nav a { margin-left: 14px; } }
+</style>
+</head>
+<body>
+<header>
+<div class="logo">茶 <span>Чай</span></div>
+<nav>
+<a href="index.html">Главная</a>
+<a href="types.html">Виды чая</a>
+<a href="ceremony.html" class="active">Церемония</a>
+<a href="history.html">История</a>
+</nav>
+</header>
+
+<div class="banner">
+<h1>Чайная церемония</h1>
+<p>Искусство медленного наслаждения каждым глотком</p>
+</div>
+
+<section>
+<h2>Как проходит заваривание</h2>
+<div class="steps">
+<div class="step"><h3>Прогрев посуды</h3><p>Ополосните чайник и чаши горячей водой — это очистит их и подготовит к чаю.</p></div>
+<div class="step"><h3>Пробуждение листа</h3><p>Залейте чай водой и сразу слейте — лист «раскроется» и отдаст первый аромат.</p></div>
+<div class="step"><h3>Пролив</h3><p>Заваривайте короткими настоями по 10–30 секунд, раскрывая вкус слоями.</p></div>
+<div class="step"><h3>Наслаждение</h3><p>Разлейте чай по чашам, вдохните аромат и пейте медленно, чувствуя послевкусие.</p></div>
+</div>
+</section>
+
+<section>
+<h2>Посуда и принадлежности</h2>
+<div class="grid">
+<div class="card">
+<img src="https://avatars.mds.yandex.net/get-mpic/16439402/2a000001986dc9cf7cf2ba54f53ff1efc981/optimize" alt="Чайник">
+<div class="card-body"><h3>Чайник из исинской глины</h3><p>Классика церемонии — глина «запоминает» чай и раскрывает его вкус.</p><a href="https://market.yandex.ru/card/elitnyy-chaynik-iz-isinskoy-gliny-s-drakonom---nabor-dlya-autentichnoy-kitayskoy-chaynoy-tseremonii-na-6-person/229866906403557376?do-waremd5=kzTmzPidM4CcIcZBAbTQfw&clid=1651" target="_blank" class="buy">Где купить</a></div>
+</div>
+<div class="card">
+<img src="https://avatars.mds.yandex.net/get-mpic/15199813/2a00000197204f0b300fd47368316e789aa5/optimize" alt="Посуда">
+<div class="card-body"><h3>Посуда для церемонии</h3><p>Чаша справедливости, пиалы и чайная доска — всё для правильного пролива.</p><a href="https://market.yandex.ru/card/nabor-dlya-kitayskoy-chaynoy-tseremonii-v-sumke--serviz-glinyanyy-s-doskoy-dlya-kitayskoy-chaynoy-tseremonii/4948452801?do-waremd5=Y2-SA0hh7uPHxAIc1zk92Q&clid=1651" target="_blank" class="buy">Где купить</a></div>
+</div>
+<div class="card">
+<img src="https://ir.ozone.ru/s3/multimedia-1-d/wc2500/20944136425.jpg" alt="Фигурки">
+<div class="card-body"><h3>Фигурки для церемонии</h3><p>Ароматные фигурки-украшения, создающие настроение чайного стола.</p><a href="https://www.ozon.ru/product/figurka-dlya-chaynoy-tseremonii-aromatnyy-stil-vysota-5-5-sm-dlina-5-sm-3577597807/" target="_blank" class="buy">Где купить</a></div>
+</div>
+<div class="card">
+<img src="https://avatars.mds.yandex.net/get-mpic/18322766/2a0000019c93a0c36772351ed41d269b0a38/orig" alt="Набор">
+<div class="card-body"><h3>Полный набор</h3><p>Готовый комплект для чайной церемонии — всё в одном, можно дарить.</p><a href="https://market.yandex.ru/card/nabor-dlya-kitayskoy-chaynoy-tseremonii-v-sumke--serviz-glinyanyy-s-doskoy-dlya-kitayskoy-chaynoy-tseremonii/4948452801?do-waremd5=Y2-SA0hh7uPHxAIc1zk92Q&clid=1651" target="_blank" class="buy">Где купить</a></div>
+</div>
+</div>
+</section>
+
+<footer><p>茶 Сделано с любовью к чаю | 2026</p></footer>
+</body>
+</html>
